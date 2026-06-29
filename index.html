@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio Nona - Menikmati hidup yang dirayakan lewat musik puitis, sambil konsisten melangkah menjadi miliarder masa depan.">
+    <meta name="keywords" content="Nona, Portfolio, Personal Portfolio, Spotify Vibe, Manifestation List, Dark Mode Luxury">
+    <meta name="author" content="Nona">
+    
+    <!-- Title -->
+    <title>Nona | Personal Space</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Premium Ambient Lighting & Background Elements -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="grid-overlay"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="header animate-fade-in">
+        <div class="logo">
+            <span class="logo-n">N</span>
+            <span class="logo-dot">.</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#hero" class="nav-link active">Home</a>
+            <a href="#rotation" class="nav-link">Rotation</a>
+            <a href="#manifestation" class="nav-link">Manifestation</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container">
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-layout">
+                <!-- Profile Image with Interactive Rings -->
+                <div class="profile-wrapper animate-slide-up" style="--delay: 1;">
+                    <div class="profile-glow"></div>
+                    <div class="ring outer-ring"></div>
+                    <div class="ring inner-ring"></div>
+                    <div class="profile-image-container">
+                        <img src="assets/profile.png" alt="Nona Profile" class="profile-img" id="profileImg">
+                    </div>
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span class="status-text">Future Billionaire</span>
+                    </div>
+                </div>
+
+                <!-- Biography & Core Pitch -->
+                <div class="hero-content animate-slide-up" style="--delay: 2;">
+                    <h1 class="hero-title">
+                        Hi, I am <span class="accent-text gradient-gold">Nona</span>
+                    </h1>
+                    <p class="hero-bio">
+                        "Menikmati hidup yang dirayakan lewat musik puitis, sambil konsisten melangkah menjadi miliarder masa depan."
+                    </p>
+                    
+                    <!-- SOCIAL MEDIA LINKS -->
+                    <div class="social-container">
+                        <p class="social-title">Connect with my rhythm:</p>
+                        <div class="social-dock">
+                            <!-- Instagram -->
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-item" data-tooltip="Instagram" id="social-instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <!-- TikTok -->
+                            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-item" data-tooltip="TikTok" id="social-tiktok">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+                                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                                </svg>
+                            </a>
+                            <!-- LinkedIn -->
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-item" data-tooltip="LinkedIn" id="social-linkedin">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a>
+                            <!-- Twitter / X -->
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-item" data-tooltip="Twitter" id="social-twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+                                    <path d="M4 4l11.733 16h4.267l-11.733 -16z"></path>
+                                    <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path>
+                                </svg>
+                            </a>
+                            <!-- Spotify -->
+                            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="social-item" data-tooltip="Spotify" id="social-spotify">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M8 12a18.45 18.45 0 0 1 8 0"></path>
+                                    <path d="M9 15a13.3 13.3 0 0 1 6 0"></path>
+                                    <path d="M7.5 9a22.2 22.2 0 0 1 9 0"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider animate-fade-in">
+
+        <!-- MY CURRENT ROTATION (Spotify Vibe Card) -->
+        <section id="rotation" class="rotation-section reveal-on-scroll">
+            <div class="section-header">
+                <span class="section-tag">Audio Spaces</span>
+                <h2 class="section-title">My Current Rotation</h2>
+                <p class="section-subtitle">Soundtracks that accompany my daily hustle and poetic reflections.</p>
+            </div>
+
+            <!-- Spotify Player Container -->
+            <div class="player-container">
+                <!-- Active Track Details Panel -->
+                <div class="player-main">
+                    <!-- Vinyl Visualizer -->
+                    <div class="vinyl-wrapper">
+                        <div class="vinyl-record" id="vinylRecord">
+                            <div class="vinyl-center-label" id="vinylLabel"></div>
+                        </div>
+                        <div class="vinyl-tonearm" id="vinylTonearm"></div>
+                    </div>
+
+                    <!-- Song Info & Simulation -->
+                    <div class="player-details">
+                        <div class="now-playing-tag">
+                            <span class="live-pulse"></span>
+                            NOW PLAYING
+                        </div>
+                        <h3 class="track-title" id="playerTitle">Nina</h3>
+                        <p class="track-artist" id="playerArtist">.Feast</p>
+
+                        <!-- Simulated Equalizer Audio Wave -->
+                        <div class="visualizer-container" id="visualizer">
+                            <span class="bar bar-1"></span>
+                            <span class="bar bar-2"></span>
+                            <span class="bar bar-3"></span>
+                            <span class="bar bar-4"></span>
+                            <span class="bar bar-5"></span>
+                            <span class="bar bar-6"></span>
+                            <span class="bar bar-7"></span>
+                            <span class="bar bar-8"></span>
+                        </div>
+
+                        <!-- Progress Bar Controls -->
+                        <div class="progress-wrapper">
+                            <span class="time-stamp" id="currentTime">0:00</span>
+                            <div class="progress-bar-bg" id="progressBarBg">
+                                <div class="progress-bar-fill" id="progressBarFill"></div>
+                            </div>
+                            <span class="time-stamp" id="durationTime">3:42</span>
+                        </div>
+
+                        <!-- Music Player Core Actions -->
+                        <div class="player-controls">
+                            <button class="control-btn" id="btnShuffle" title="Shuffle">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="control-icon"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>
+                            </button>
+                            <button class="control-btn" id="btnPrev" title="Previous">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="control-icon"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="5" x2="5" y2="19"></line></svg>
+                            </button>
+                            <button class="control-btn play-btn" id="btnPlay" title="Play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="control-icon play-svg" id="playIcon"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="control-icon pause-svg hidden" id="pauseIcon"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                            </button>
+                            <button class="control-btn" id="btnNext" title="Next">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="control-icon"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+                            </button>
+                            <button class="control-btn" id="btnRepeat" title="Repeat">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="control-icon"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Song List Grid -->
+                <div class="playlist-panel">
+                    <h4 class="playlist-header">My Library</h4>
+                    <div class="playlist-songs" id="songsList">
+                        <!-- Song Item 1 -->
+                        <div class="song-item active" data-index="0" data-title="Nina" data-artist=".Feast" data-duration="3:42">
+                            <span class="song-num">01</span>
+                            <div class="song-cover-mini cover-1">
+                                <span class="vinyl-mini-spin"></span>
+                            </div>
+                            <div class="song-info-mini">
+                                <span class="song-title-mini">Nina</span>
+                                <span class="song-artist-mini">.Feast</span>
+                            </div>
+                            <span class="song-duration-mini">3:42</span>
+                            <div class="song-status-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sound-wave-icon"><line x1="4" y1="12" x2="4" y2="12"></line><line x1="9" y1="12" x2="9" y2="12"></line><line x1="14" y1="12" x2="14" y2="12"></line><line x1="19" y1="12" x2="19" y2="12"></line></svg>
+                            </div>
+                        </div>
+                        <!-- Song Item 2 -->
+                        <div class="song-item" data-index="1" data-title="Taruh" data-artist="Nadin Amizah" data-duration="4:12">
+                            <span class="song-num">02</span>
+                            <div class="song-cover-mini cover-2">
+                                <span class="vinyl-mini-spin"></span>
+                            </div>
+                            <div class="song-info-mini">
+                                <span class="song-title-mini">Taruh</span>
+                                <span class="song-artist-mini">Nadin Amizah</span>
+                            </div>
+                            <span class="song-duration-mini">4:12</span>
+                            <div class="song-status-icon"></div>
+                        </div>
+                        <!-- Song Item 3 -->
+                        <div class="song-item" data-index="2" data-title="Semua Aku Dirayakan" data-artist="Nadin Amizah" data-duration="4:58">
+                            <span class="song-num">03</span>
+                            <div class="song-cover-mini cover-3">
+                                <span class="vinyl-mini-spin"></span>
+                            </div>
+                            <div class="song-info-mini">
+                                <span class="song-title-mini">Semua Aku Dirayakan</span>
+                                <span class="song-artist-mini">Nadin Amizah</span>
+                            </div>
+                            <span class="song-duration-mini">4:58</span>
+                            <div class="song-status-icon"></div>
+                        </div>
+                        <!-- Song Item 4 -->
+                        <div class="song-item" data-index="3" data-title="Sorai" data-artist="Nadin Amizah" data-duration="4:24">
+                            <span class="song-num">04</span>
+                            <div class="song-cover-mini cover-4">
+                                <span class="vinyl-mini-spin"></span>
+                            </div>
+                            <div class="song-info-mini">
+                                <span class="song-title-mini">Sorai</span>
+                                <span class="song-artist-mini">Nadin Amizah</span>
+                            </div>
+                            <span class="song-duration-mini">4:24</span>
+                            <div class="song-status-icon"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider reveal-on-scroll">
+
+        <!-- THE MANIFESTATION LIST (My Top 5 Wishlist) -->
+        <section id="manifestation" class="manifestation-section reveal-on-scroll">
+            <div class="section-header">
+                <span class="section-tag">Vision & Aspiration</span>
+                <h2 class="section-title">The Manifestation List</h2>
+                <p class="section-subtitle">Visualizing landmarks, mental shifts, and material achievements destined for my lifetime.</p>
+            </div>
+
+            <!-- Vision Board Grid -->
+            <div class="manifestation-grid">
+                <!-- Item 1 -->
+                <div class="manifestation-card glass-card hover-glow copper-glow">
+                    <div class="card-bg-glow"></div>
+                    <div class="card-header-icon color-gold">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <span class="manifestation-num">01</span>
+                    <h3 class="manifestation-title">Menjadi Miliarder</h3>
+                    <p class="manifestation-desc">Membangun kebebasan finansial mutlak untuk mewujudkan ide puitis menjadi bisnis skala besar dengan dampak positif.</p>
+                    <div class="manifestation-status">
+                        <span class="status-marker loaded"></span> In Progress
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="manifestation-card glass-card hover-glow copper-glow">
+                    <div class="card-bg-glow"></div>
+                    <div class="card-header-icon color-copper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <span class="manifestation-num">02</span>
+                    <h3 class="manifestation-title">Memiliki Lamborghini</h3>
+                    <p class="manifestation-desc">Simbol seni teknik modern dan momentum akselerasi cepat dalam karir. Sebuah visualisasi kecepatan dan presisi.</p>
+                    <div class="manifestation-status">
+                        <span class="status-marker pending"></span> Envisioned
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="manifestation-card glass-card hover-glow copper-glow">
+                    <div class="card-bg-glow"></div>
+                    <div class="card-header-icon color-gold">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
+                    <span class="manifestation-num">03</span>
+                    <h3 class="manifestation-title">Uang Melimpah</h3>
+                    <p class="manifestation-desc">Menciptakan aliran kekayaan berkelanjutan yang dapat menyokong seni, keluarga, dan berbagai aksi filantropi secara konstan.</p>
+                    <div class="manifestation-status">
+                        <span class="status-marker loaded"></span> Growing
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="manifestation-card glass-card hover-glow copper-glow">
+                    <div class="card-bg-glow"></div>
+                    <div class="card-header-icon color-sage">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 16v-4"></path>
+                            <path d="M12 8h.01"></path>
+                        </svg>
+                    </div>
+                    <span class="manifestation-num">04</span>
+                    <h3 class="manifestation-title">Manusia yang Jenius</h3>
+                    <p class="manifestation-desc">Mengasah kreativitas, kecerdasan emosional, dan nalar logis agar senantiasa melahirkan ide solutif dan karya bernilai tinggi.</p>
+                    <div class="manifestation-status">
+                        <span class="status-marker active"></span> Learning
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="manifestation-card glass-card hover-glow copper-glow large-card">
+                    <div class="card-bg-glow"></div>
+                    <div class="card-header-icon color-copper">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M2 12h20"></path>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <span class="manifestation-num">05</span>
+                    <h3 class="manifestation-title">Bisa Keliling Dunia</h3>
+                    <p class="manifestation-desc">Menikmati berbagai keindahan lanskap bumi, menyerap perspektif kultural baru, dan mencari inspirasi puitis dari berbagai penjuru dunia.</p>
+                    <div class="manifestation-status">
+                        <span class="status-marker pending"></span> Scheduled
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer reveal-on-scroll">
+        <div class="footer-divider"></div>
+        <div class="footer-content">
+            <p class="footer-brand">&copy; 2026 Nona. All Rights Reserved.</p>
+            <p class="footer-tagline">"Hidup puitis, langkah taktis."</p>
+        </div>
+    </footer>
+
+    <!-- Audio Synth Prompt Overlay (Accessibility and permission activation) -->
+    <div class="audio-banner hidden" id="audioBanner">
+        <div class="audio-banner-content">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="audio-banner-icon"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+            <span>Aktifkan suara ambient untuk pengalaman musik puitis yang maksimal.</span>
+            <button class="audio-banner-btn" id="btnEnableAudio">Aktifkan</button>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
